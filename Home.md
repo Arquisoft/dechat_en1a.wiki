@@ -2,6 +2,6 @@
 
 ## Contents of the Wiki
 
-This Wiki will consist of:
+This Wiki consists of:
 * [The minutes of the group meetings.](https://github.com/Arquisoft/dechat_en1a/wiki/Minutes)
 * Useful resources related to the project.
